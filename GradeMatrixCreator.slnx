@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GradeMatrixCreator.Tests/GradeMatrixCreator.Tests.csproj" />
+  <Project Path="GradeMatrixCreator/GradeMatrixCreator.csproj" />
+</Solution>

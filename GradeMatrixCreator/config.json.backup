@@ -1,0 +1,34 @@
+{
+  "StudentsFile": "TestData/students.txt",
+  "OutputType": "LocalExcel",
+  "OutputPath": "Output/Bedomningsmatris",
+  "Courses": [
+    {
+      "Name": "Programmering 1",
+      "Code": "PRRPRR01",
+      "RequirementsFile": "TestData/requirements.txt",
+      "Assessments": [
+        "Labb 1 - Grundläggande programmering",
+        "Labb 2 - Villkor och loopar",
+        "Labb 3 - Metoder och funktioner",
+        "Projektarbete",
+        "Slutprov"
+      ]
+    },
+    {
+      "Name": "Databasteknik",
+      "Code": "DATDAT01",
+      "RequirementsFile": "TestData/requirements_database.txt",
+      "Assessments": [
+        "Labb 1 - SQL grundläggande",
+        "Labb 2 - JOIN och relationer",
+        "Labb 3 - Databasdesign",
+        "Projektarbete"
+      ]
+    }
+  ],
+  "_comment_OutputType": "Välj mellan: LocalExcel, LocalOpenDocument, eller GoogleSheets",
+  "_comment_GoogleSheets": "Om OutputType är GoogleSheets, lägg till nedanstående rader:",
+  "GoogleCredentialsPath": "credentials.json",
+  "SpreadsheetTitle": "Bedömningsmatris - Programmering 2025"
+}

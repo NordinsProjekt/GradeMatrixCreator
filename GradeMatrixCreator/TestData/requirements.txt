@@ -1,0 +1,19 @@
+## PRRPRR01 - Programmering 1
+
+#Kunskap
+Eleven kan redogöra för grundläggande programmeringskoncept
+Eleven kan förklara skillnaden mellan olika datatyper
+Eleven kan beskriva hur villkorssatser fungerar
+Eleven kan redogöra för loopar och iteration
+
+#Färdigheter
+Eleven kan skriva enkla program i C#
+Eleven kan använda variabler och datatyper korrekt
+Eleven kan implementera villkorssatser
+Eleven kan implementera loopar
+Eleven kan felsöka enklare program
+
+#Kompetenser
+Eleven kan självständigt planera och strukturera ett mindre programmeringsprojekt
+Eleven kan bedöma och välja lämpliga programmeringslösningar
+Eleven kan reflektera över sitt eget lärande inom programmering

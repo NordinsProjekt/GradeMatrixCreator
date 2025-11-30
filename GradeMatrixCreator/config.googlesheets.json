@@ -1,0 +1,29 @@
+{
+  "_comment": "EXEMPEL: Konfiguration för Google Sheets online",
+  "StudentsFile": "TestData/students.txt",
+  "OutputType": "GoogleSheets",
+  "GoogleCredentialsPath": "credentials.json",
+  "SpreadsheetTitle": "Bedömningsmatris - Programmering 2025",
+  "Courses": [
+    {
+      "RequirementsFile": "TestData/requirements.txt",
+      "Assessments": [
+        "Labb 1 - Grundläggande programmering",
+        "Labb 2 - Villkor och loopar",
+        "Labb 3 - Metoder och funktioner",
+        "Projektarbete",
+        "Slutprov"
+      ]
+    },
+    {
+      "RequirementsFile": "TestData/requirements_database.txt",
+      "Assessments": [
+        "Labb 1 - SQL grundläggande",
+        "Labb 2 - JOIN och relationer",
+        "Labb 3 - Databasdesign",
+        "Projektarbete"
+      ]
+    }
+  ],
+  "_instruction": "Kursnamn läses från requirements-filerna (första raden med ##). För att använda denna config: 1) Setup Google API, 2) Ladda ner credentials.json, 3) Byt namn på denna fil till config.json"
+}

@@ -1,0 +1,16 @@
+## DATDAT01 - Databasteknik
+
+#Kunskap
+Eleven kan redogöra för relationsdatabaser och SQL
+Eleven kan förklara normaliseringsformer
+Eleven kan beskriva olika typer av relationer mellan tabeller
+
+#Färdigheter
+Eleven kan skapa tabeller med lämpliga datatyper
+Eleven kan skriva SELECT-frågor för att hämta data
+Eleven kan använda JOIN för att kombinera tabeller
+Eleven kan implementera CRUD-operationer
+
+#Kompetenser
+Eleven kan designa en databas för ett verkligt scenario
+Eleven kan optimera databasfrågor för bättre prestanda
