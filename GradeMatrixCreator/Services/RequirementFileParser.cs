@@ -23,9 +23,7 @@ namespace GradeMatrixCreator.Services
             var lines = File.ReadAllLines(filePath, Encoding.UTF8);
 
             RequirementType? currentType = null;
-            int kunskapCounter = 1;
-            int färdighetCounter = 1;
-            int kompetensCounter = 1;
+            int continuousCounter = 1; // Kontinuerlig räknare för alla kategorier
 
             foreach (var line in lines)
             {
@@ -63,18 +61,11 @@ namespace GradeMatrixCreator.Services
                     continue;
                 }
 
-                // Add requirement with appropriate numbering
+                // Add requirement with continuous numbering
                 if (currentType.HasValue)
                 {
-                    int number = currentType.Value switch
-                    {
-                        RequirementType.Kunskap => kunskapCounter++,
-                        RequirementType.Färdighet => färdighetCounter++,
-                        RequirementType.Kompetens => kompetensCounter++,
-                        _ => 0
-                    };
-
-                    result.Requirements.Add(new Requirement(currentType.Value, number, trimmedLine));
+                    result.Requirements.Add(new Requirement(currentType.Value, continuousCounter, trimmedLine));
+                    continuousCounter++;
                 }
             }
 

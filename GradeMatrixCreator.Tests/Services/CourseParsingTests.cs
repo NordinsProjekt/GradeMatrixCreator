@@ -82,6 +82,13 @@ Eleven kan designa databaser";
             Assert.Equal(2, färdigheter.Count);
             Assert.Single(kompetenser);
 
+            // Verifiera kontinuerlig numrering
+            Assert.Equal("K01", kunskaper[0].Code);
+            Assert.Equal("K02", kunskaper[1].Code);
+            Assert.Equal("F03", färdigheter[0].Code); // Fortsätter från 3
+            Assert.Equal("F04", färdigheter[1].Code);
+            Assert.Equal("Ko05", kompetenser[0].Code); // Fortsätter från 5
+
             // Cleanup
             File.Delete(tempFile);
         }

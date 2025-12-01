@@ -1,0 +1,31 @@
+{
+  "StudentsFile": "TestData/students.txt",
+  "OutputType": "LocalExcel",
+  "OutputPath": "Output/Bedomningsmatris",
+  "Courses": [
+    {
+      "RequirementsFile": "TestData/requirements.txt",
+      "Assessments": [
+        "Labb 1 - Grundl�ggande programmering",
+        "Labb 2 - Villkor och loopar",
+        "Labb 3 - Metoder och funktioner",
+        "Projektarbete",
+        "Slutprov"
+      ]
+    },
+    {
+      "RequirementsFile": "TestData/requirements_database.txt",
+      "Assessments": [
+        "Labb 1 - SQL grundl�ggande",
+        "Labb 2 - JOIN och relationer",
+        "Labb 3 - Databasdesign",
+        "Projektarbete"
+      ]
+    }
+  ],
+  "_comment_OutputType": "V�lj mellan: LocalExcel, LocalOpenDocument, eller GoogleSheets",
+  "_comment_CourseInfo": "Kursnamn och kurskod l�ses nu fr�n requirements-filerna (f�rsta raden med ##)",
+  "_comment_GoogleSheets": "Om OutputType �r GoogleSheets, l�gg till nedanst�ende rader:",
+  "GoogleCredentialsPath": "credentials.json",
+  "SpreadsheetTitle": "Bed�mningsmatris - Programmering 2025"
+}

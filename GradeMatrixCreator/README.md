@@ -7,7 +7,7 @@ Ett verktyg för att automatiskt skapa bedömningsmatriser baserat på elever, kuns
 - ? **Lokala Excel-filer** - Skapar .xlsx-filer direkt på din dator (ingen molnintegration krävs!)
 - ? **Automatisk parsning** - Läser kursnamn, kurskod och krav från textfiler
 - ? **Enkel konfiguration** - Kursinformation läses från requirement-filerna med `##`
-- ? **Automatisk numrering** - K01, K02... F01, F02... Ko01, Ko02...
+- ? **Kontinuerlig numrering** - K01, K02, K03, F04, F05, F06, Ko07... (fortsätter över kategorier!)
 - ? **Svenska tecken** - Perfekt stöd för å, ä, ö med UTF-8
 - ? **Multi-kurs support** - Flera kurser per elev i samma flik
 - ? **Professionell formatering** - Färger, ramar, fryst header
@@ -61,6 +61,7 @@ Eleven kan bedöma och välja lämpliga programmeringslösningar
 - `##` = Kursnamn och kurskod (format: `KURSKOD - Kursnamn` eller bara `Kursnamn`)
 - `#` = Kategori (Kunskap, Färdigheter, Kompetenser)
 - Ett krav per rad under varje kategori
+- **Numrering fortsätter över kategorier:** K01, K02, K03, F04, F05, Ko06...
 
 ### 4. Konfigurera (config.json)
 
@@ -159,8 +160,10 @@ Alternativt utan kurskod:
 
 **Kategorier** börjar med `#`:
 - `#Kunskap` ? K01, K02, K03...
-- `#Färdigheter` ? F01, F02, F03...
-- `#Kompetenser` ? Ko01, Ko02, Ko03...
+- `#Färdigheter` ? F04, F05, F06... (fortsätter från där Kunskap slutade!)
+- `#Kompetenser` ? Ko07, Ko08, Ko09... (fortsätter vidare!)
+
+**Kontinuerlig numrering:** Alla krav får ett unikt nummer som fortsätter genom hela filen, oavsett kategori.
 
 Se `REQUIREMENTS_FORMAT.md` för fullständig dokumentation.
 
@@ -365,38 +368,34 @@ Efter generering:
 - **SNABBGUIDE.md** - Kortversion för snabb start
 - **PLAN.md** - Utvecklingsplan och features
 - **ENCODING_FIX.md** - Information om UTF-8-hantering
+- **CONFIG_GUIDE.md** - Guide för config.json-hantering
 
-## ?? Teknisk Stack
+## ?? Relaterade Verktyg
 
-- **Språk:** C# 13.0
-- **Framework:** .NET 9.0
-- **Excel:** ClosedXML 0.105.0
-- **Google Sheets:** Google.Apis.Sheets.v4 (valfritt)
-- **Konfiguration:** Microsoft.Extensions.Configuration
-- **Testning:** xUnit 2.9.3
+### CopyDefaultToAll
 
-## ?? Versionshistorik
+Ett hjälpverktyg för att uppdatera alla elevers flikar med samma innehåll från första fliken (mallen).
 
-### v2.0 (Aktuell)
-- ? **Nytt:** Kursnamn läses från requirement-filer med `##`
-- ? **Förenklad config:** Behöver inte ange Name och Code längre
-- ?? **Fix:** Svenska tecken fungerar perfekt (UTF-8)
-- ? **Lokala filer som standard:** Ingen Google API-setup krävs
-- ?? **22 tester:** Inkl. nya tester för kursnamn-parsning
+**Användning:**
+1. Skapa bedömningsmatris med GradeMatrixCreator
+2. Redigera första fliken (mallen) i Excel
+3. Kör CopyDefaultToAll för att kopiera ändringarna till alla elevers flikar
 
-### v1.0
-- ? Grundläggande funktionalitet
-- ? Google Sheets-integration
-- ? Automatisk numrering
-- ? Multi-kurs support
+Se `CopyDefaultToAll/README.md` för mer information.
 
-## ?? Licens
+**Snabbstart:**
+```bash
+cd CopyDefaultToAll
+dotnet build -c Release
+# Kopiera bin/Release/net10.0/CopyDefaultToAll.exe till Excel-filens mapp
+# Dubbelklicka på CopyDefaultToAll.exe
+```
 
-Detta är ett skolprojekt för intern användning.
-
-## ?? Författare
-
-Skapat för att underlätta skapandet av bedömningsmatriser i utbildningssammanhang.
+**Perfekt för:**
+- ?? Uppdatera bedömningsstrukturer
+- ?? Ändra formatering på alla flikar samtidigt
+- ? Lägga till nya assessment-kolumner
+- ?? Starta nytt läsår med samma struktur
 
 ## ?? Support
 

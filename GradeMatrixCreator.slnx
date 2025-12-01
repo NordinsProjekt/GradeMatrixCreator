@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="CopyDefaultToAll.Tests/CopyDefaultToAll.Tests.csproj" />
+  <Project Path="CopyDefaultToAll/CopyDefaultToAll.csproj" />
   <Project Path="GradeMatrixCreator.Tests/GradeMatrixCreator.Tests.csproj" />
   <Project Path="GradeMatrixCreator/GradeMatrixCreator.csproj" />
 </Solution>

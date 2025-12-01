@@ -73,8 +73,9 @@ namespace GradeMatrixCreator.Tests.Services
 
             var färdigheter = requirements.Where(r => r.Type == RequirementType.Färdighet).ToList();
             Assert.Equal(2, färdigheter.Count);
-            Assert.Equal("F01", färdigheter[0].Code);
-            Assert.Equal("F02", färdigheter[1].Code);
+            // Kontinuerlig numrering: färdigheter fortsätter från 4
+            Assert.Equal("F04", färdigheter[0].Code);
+            Assert.Equal("F05", färdigheter[1].Code);
 
             // Cleanup
             File.Delete(tempFile);

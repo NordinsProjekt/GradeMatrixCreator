@@ -6,26 +6,17 @@
     {
       "RequirementsFile": "TestData/requirements.txt",
       "Assessments": [
-        "Labb 1 - Grundlï¿½ggande programmering",
+        "Labb 1 - Kiosk meny",
         "Labb 2 - Villkor och loopar",
         "Labb 3 - Metoder och funktioner",
         "Projektarbete",
         "Slutprov"
       ]
-    },
-    {
-      "RequirementsFile": "TestData/requirements_database.txt",
-      "Assessments": [
-        "Labb 1 - SQL grundlï¿½ggande",
-        "Labb 2 - JOIN och relationer",
-        "Labb 3 - Databasdesign",
-        "Projektarbete"
-      ]
     }
   ],
-  "_comment_OutputType": "Vï¿½lj mellan: LocalExcel, LocalOpenDocument, eller GoogleSheets",
-  "_comment_CourseInfo": "Kursnamn och kurskod lï¿½ses nu frï¿½n requirements-filerna (fï¿½rsta raden med ##)",
-  "_comment_GoogleSheets": "Om OutputType ï¿½r GoogleSheets, lï¿½gg till nedanstï¿½ende rader:",
+  "_comment_OutputType": "Välj mellan: LocalExcel, LocalOpenDocument, eller GoogleSheets",
+  "_comment_CourseInfo": "Kursnamn och kurskod läses nu från requirements-filerna (första raden med ##)",
+  "_comment_GoogleSheets": "Om OutputType är GoogleSheets, lägg till nedanstående rader:",
   "GoogleCredentialsPath": "credentials.json",
-  "SpreadsheetTitle": "Bedï¿½mningsmatris - Programmering 2025"
+  "SpreadsheetTitle": "Bedömningsmatris - Programmering 2025"
 }
